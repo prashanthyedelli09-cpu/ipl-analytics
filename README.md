@@ -74,6 +74,8 @@ Currently in progress. Data preparation, dashboard development, and analysis are
 **Prashanth Yedelli**
 
 Aspiring Data Analyst | B.Tech – Artificial Intelligence and Machine Learning
+<img width="569" height="313" alt="Screenshot 2026-12-17 215723" src="https://github.com/user-attachments/assets/9ee2ecb3-832f-4eaf-bbb5-c4be6f58f0a1" />
+
 
 ## ⭐ Conclusion
 This project demonstrates practical data analytics skills, including data cleaning, data visualisation, dashboard development, and extracting meaningful insights from IPL data.
